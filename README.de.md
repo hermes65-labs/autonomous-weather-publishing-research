@@ -8,7 +8,7 @@
 
 ## Projektüberblick
 
-Das Projekt setzt einen durchgängigen Ablauf um, der aktuelle Wetterinformationen recherchiert, Texte und KI-generierte Illustrationen erstellt und die fertigen Beiträge autonom auf Instagram veröffentlicht. Der Ablauf wird in einer separaten Hermes-Instanz automatisch nach einem festen Zeitplan ausgeführt.
+Das Projekt setzt einen durchgängigen Ablauf um, der aktuelle Wetterinformationen recherchiert, Texte und KI-generierte Illustrationen erstellt und die fertigen Beiträge autonom auf Instagram veröffentlicht. Der Ablauf wird in einer Hermes-Agent-Instanz automatisch nach einem festen Zeitplan ausgeführt.
 
 Die Inhalte verbinden lokale Ingolstädter Motive mit Wetterinformationen. Beispiele sind Stadttheater, Saturn Arena, Rathaus und Donaustrand. Die Illustrationen werden als KI-generiert und nicht als dokumentarische Fotografien gekennzeichnet.
 
@@ -18,7 +18,7 @@ Das Projekt untersucht, wie autonome Veröffentlichung aktuelle externe Informat
 
 ## Systemaufbau
 
-Eine separate Hermes-Instanz verbindet Wetterrecherche, Text- und Bilderzeugung, zustandsbehaftete Motivauswahl und Instagram-Veröffentlichung. Aktuelle Wetterdaten bestimmen sowohl die erzeugte Szene als auch die im Bild integrierten Wetterinformationen mit. Der Auswahlzustand verbindet aufeinanderfolgende Durchläufe und verhindert die unmittelbare Wiederverwendung desselben Motivs.
+Eine Hermes-Agent-Instanz verbindet Wetterrecherche, Text- und Bilderzeugung, zustandsbehaftete Motivauswahl und Instagram-Veröffentlichung. Aktuelle Wetterdaten bestimmen sowohl die erzeugte Szene als auch die im Bild integrierten Wetterinformationen mit. Der Auswahlzustand verbindet aufeinanderfolgende Durchläufe und verhindert die unmittelbare Wiederverwendung desselben Motivs.
 
 ## Funktionaler Ablauf
 

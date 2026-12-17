@@ -8,7 +8,7 @@
 
 ## Project overview
 
-The project implements an end-to-end workflow that researches current weather, creates text and AI-generated illustrations, and publishes the resulting posts autonomously on Instagram. The workflow runs automatically on a fixed schedule in a separate Hermes instance.
+The project implements an end-to-end workflow that researches current weather, creates text and AI-generated illustrations, and publishes the resulting posts autonomously on Instagram. The workflow runs automatically on a fixed schedule in a Hermes agent instance.
 
 The content combines local Ingolstadt motifs with weather information. Examples include the Stadttheater, Saturn Arena, Rathaus and Donaustrand. The illustrations are identified as AI-generated rather than documentary photographs.
 
@@ -18,7 +18,7 @@ The project explores how autonomous publishing can combine up-to-date external i
 
 ## System design
 
-A separate Hermes instance combines weather research, text and image generation, stateful motif selection and Instagram publishing. Current weather data informs both the generated scene and the weather information integrated into the image. Selection state connects successive runs and prevents consecutive reuse of the same motif.
+A Hermes agent instance combines weather research, text and image generation, stateful motif selection and Instagram publishing. Current weather data informs both the generated scene and the weather information integrated into the image. Selection state connects successive runs and prevents consecutive reuse of the same motif.
 
 ## Functional workflow
 
