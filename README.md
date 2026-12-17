@@ -22,6 +22,10 @@ A Hermes agent instance combines weather research, text and image generation, st
 
 ## Functional workflow
 
+![Autonomous weather publishing workflow with motif continuity and a run-wide failure policy](assets/weather-publishing-workflow.en.png)
+
+Functional workflow of a Hermes agent instance, including motif continuity and the failure policy applying to the entire run.
+
 1. A scheduled run retrieves current public weather data. The project uses **Open-Meteo**, with plausibility checks using **Bright Sky/DWD**.
 2. Motif selection takes the previous selection into account to avoid consecutive repetition.
 3. Current weather data is passed to image generation. Both the scene and the weather information integrated into the image reflect that input.
@@ -45,6 +49,26 @@ The linked September 2026 posts illustrate the combination of local motifs, AI-g
 - [Stadttheater](https://www.instagram.com/hermespublic2026/p/DdZP82-ICNf/)
 - [Saturn Arena](https://www.instagram.com/hermespublic2026/p/DdX9opkgM43/)
 - [Donaustrand](https://www.instagram.com/hermespublic2026/p/DdTeOgYm3PS/)
+
+The unchanged browser captures from 17 December 2026 retain the original German post content; the caption is shown in two scroll-panel positions, not as a montage.
+
+### Profile overview – 12 publicly loaded posts
+
+![Original Instagram profile overview showing 12 publicly loaded weather posts](assets/instagram-profile-grid.png)
+
+Original profile-grid capture; the visible series is from September 2026.
+
+### Post image and caption start
+
+![Original Stadttheater post showing the weather illustration and the beginning of its German caption](assets/instagram-post-caption-start.png)
+
+Stadttheater post with weather information and the beginning of its caption.
+
+### Same post – caption continuation
+
+![The same original Stadttheater post with the German caption scrolled to its continuation](assets/instagram-post-caption-end.png)
+
+Continuation of the same caption, including data sources and the AI-illustration label.
 
 These examples document published content, not continuous availability today.
 

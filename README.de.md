@@ -22,6 +22,10 @@ Eine Hermes-Agent-Instanz verbindet Wetterrecherche, Text- und Bilderzeugung, zu
 
 ## Funktionaler Ablauf
 
+![Ablauf der autonomen Wetterveröffentlichung mit Motivkontinuität und durchlaufweiter Fehlerregel](assets/weather-publishing-workflow.de.png)
+
+Funktionaler Ablauf einer Hermes-Agent-Instanz mit Motivkontinuität und einer Fehlerregel für den gesamten Durchlauf.
+
 1. Ein zeitgesteuerter Durchlauf ruft aktuelle öffentliche Wetterdaten ab. Das Projekt verwendet **Open-Meteo** sowie Plausibilitätschecks mit **Bright Sky/DWD**.
 2. Die Motivauswahl berücksichtigt die vorherige Auswahl, um direkte Wiederholungen zu vermeiden.
 3. Aktuelle Wetterdaten werden an die Bilderzeugung übergeben. Sowohl die Szene als auch die im Bild integrierten Wetterinformationen berücksichtigen diese Eingabe.
@@ -45,6 +49,26 @@ Die verlinkten Septemberbeiträge aus 2026 veranschaulichen die Verbindung lokal
 - [Stadttheater](https://www.instagram.com/hermespublic2026/p/DdZP82-ICNf/)
 - [Saturn Arena](https://www.instagram.com/hermespublic2026/p/DdX9opkgM43/)
 - [Donaustrand](https://www.instagram.com/hermespublic2026/p/DdTeOgYm3PS/)
+
+Die unveränderten Browseraufnahmen vom 17. Dezember 2026 zeigen die deutschsprachigen Originalbeiträge; die Beitragsbeschreibung ist wegen des Instagram-Scrollbereichs in zwei Ansichten statt als Montage dargestellt.
+
+### Profilübersicht – 12 öffentlich geladene Beiträge
+
+![Originale Instagram-Profilübersicht mit 12 öffentlich geladenen Wetterbeiträgen](assets/instagram-profile-grid.png)
+
+Originalaufnahme des Profilrasters; die sichtbare Serie stammt aus September 2026.
+
+### Beitragsbild und Anfang der Beschreibung
+
+![Originaler Stadttheater-Beitrag mit Wetterillustration und Anfang der deutschen Beitragsbeschreibung](assets/instagram-post-caption-start.png)
+
+Stadttheater-Beitrag mit Wetterinformationen und dem Anfang seiner Beschreibung.
+
+### Derselbe Beitrag – Fortsetzung der Beschreibung
+
+![Derselbe originale Stadttheater-Beitrag mit zur Fortsetzung gescrollter deutscher Beschreibung](assets/instagram-post-caption-end.png)
+
+Fortsetzung derselben Beschreibung mit Datenquellen und Kennzeichnung als KI-Illustration.
 
 Diese Beispiele dokumentieren veröffentlichte Inhalte, keine heutige durchgängige Verfügbarkeit.
 
